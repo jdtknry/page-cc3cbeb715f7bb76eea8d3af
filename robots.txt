@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jszfsc.cn/sitemap.xml
